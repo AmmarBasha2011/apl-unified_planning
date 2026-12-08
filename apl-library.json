@@ -1,0 +1,20 @@
+{
+  "name": "unified_planning",
+  "package": "unified_planning",
+  "version": "1.0.0",
+  "title": "مكتبة unified_planning — مكتبة unified_planning للغة APL للغة APL",
+  "description": "مكتبة unified_planning للغة APL. كلمات عربية للغة APL تلف حزمة unified_planning.",
+  "entry": "unified_planning_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "unified_planning"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "unified_planning"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-unified_planning"
+}
